@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --background-color: #f8f9fa;
+            --text-color: #2c3e50;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Tajawal', 'Arial', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--primary-color);
+            margin: 2rem 0;
+            font-size: 2.5rem;
+        }
+
+        .items-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            padding: 1rem;
+        }
+
+        .item {
+            background: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+            position: relative;
+        }
+
+        .item:hover {
+            transform: translateY(-3px);
+        }
+
+        .item h3 {
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .item p {
+            margin-bottom: 1rem;
+            color: #666;
+        }
+
+        .code-container {
+            position: relative;
+            background-color: #f4f4f4;
+            border-radius: 6px;
+            margin: 1rem 0;
+            padding: 1rem;
+        }
+
+        pre {
+            padding: 1rem;
+            overflow-x: auto;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+        }
+
+        code {
+            display: block;
+            direction: ltr;
+        }
+
+        .copy-btn {
+            position: absolute;
+            top: 0.5rem;
+            right: 0.5rem;
+            background-color: var(--secondary-color);
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-family: inherit;
+            transition: background-color 0.2s;
+        }
+
+        .copy-btn:hover {
+            background-color: #2980b9;
+        }
+
+        .notification {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            display: none;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+                padding: 10px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .items-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <h1>💻 Python Corse By ~ NOoR Alhani</h1>
+
+    <div class="items-grid">
+        <!-- المثال 1 -->
+        <div class="item">
+            <h3>1. عرض النصوص</h3>
+            <p>طباعة رسالة إلى واجهة المستخدم</p>
+            <div class="code-container">
+                <pre><code>print("مرحبا بالعالم!")</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 2 -->
+        <div class="item">
+            <h3>2. إنشاء قائمة</h3>
+            <p>تخزين مجموعة من العناصر في متغير واحد</p>
+            <div class="code-container">
+                <pre><code>أرقام = [1, 2, 3, 4, 5]</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 3 -->
+        <div class="item">
+            <h3>3. الحلقات التكرارية</h3>
+            <p>التكرار عبر عناصر القائمة</p>
+            <div class="code-container">
+                <pre><code>for رقم in أرقام:
+    print(رقم)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 4 -->
+        <div class="item">
+            <h3>4. الشروط الشرطية</h3>
+            <p>اتخاذ قرار بناءً على شرط</p>
+            <div class="code-container">
+                <pre><code>if 5 > 3:
+    print("5 أكبر من 3")</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 5 -->
+        <div class="item">
+            <h3>5. تعريف الدوال</h3>
+            <p>إنشاء دالة مخصصة</p>
+            <div class="code-container">
+                <pre><code>def ضعف(رقم):
+    return رقم * 2</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 6 -->
+        <div class="item">
+            <h3>6. الدوال المجهولة</h3>
+            <p>دالة لامدا البسيطة</p>
+            <div class="code-container">
+                <pre><code>مربع = lambda x: x * x</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 7 -->
+        <div class="item">
+            <h3>7. القواميس</h3>
+            <p>تخزين البيانات الزوجية</p>
+            <div class="code-container">
+                <pre><code>مستخدم = {
+    "الاسم": "أحمد",
+    "العمر": 25
+}</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 8 -->
+        <div class="item">
+            <h3>8. إدارة الملفات</h3>
+            <p>قراءة محتوى ملف نصي</p>
+            <div class="code-container">
+                <pre><code>with open("ملف.txt", "r") as ملف:
+    محتوى = ملف.read()</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 9 -->
+        <div class="item">
+            <h3>9. معالجة الاستثناءات</h3>
+            <p>التعامل مع الأخطاء</p>
+            <div class="code-container">
+                <pre><code>try:
+    ناتج = 10 / 0
+except ZeroDivisionError:
+    print("خطأ في القسمة على صفر")</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 10 -->
+        <div class="item">
+            <h3>10. استيراد المكتبات</h3>
+            <p>استخدام مكتبة math</p>
+            <div class="code-container">
+                <pre><code>import math
+print(math.sqrt(16))</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 11 -->
+        <div class="item">
+            <h3>11. إنشاء Tuple</h3>
+            <p>إنشاء tuple يحتوي على قيم ثابتة.</p>
+            <div class="code-container">
+                <pre id="code11"><code>my_tuple = (1, 2, 3, 4)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 12 -->
+        <div class="item">
+            <h3>12. حلقة While</h3>
+            <p>استخدام حلقة <code>while</code> للتكرار حتى يتحقق الشرط.</p>
+            <div class="code-container">
+                <pre id="code12"><code>counter = 0
+while counter < 5:
+    print(counter)
+    counter += 1</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 13 -->
+        <div class="item">
+            <h3>13. إنشاء Set</h3>
+            <p>إنشاء مجموعة تحتوي على عناصر فريدة.</p>
+            <div class="code-container">
+                <pre id="code13"><code>my_set = {1, 2, 3, 4}</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 14 -->
+        <div class="item">
+            <h3>14. دمج السلاسل النصية</h3>
+            <p>دمج السلاسل النصية باستخدام <code>+</code>.</p>
+            <div class="code-container">
+                <pre id="code14"><code>greeting = "Hello"
+name = "Alice"
+print(greeting + " " + name)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 15 -->
+        <div class="item">
+            <h3>15. تنسيق السلاسل النصية</h3>
+            <p>تنسيق السلاسل النصية باستخدام <code>f-string</code>.</p>
+            <div class="code-container">
+                <pre id="code15"><code>name = "Alice"
+print(f"Hello, {name}!")</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 16 -->
+        <div class="item">
+            <h3>16. إضافة عنصر إلى القائمة</h3>
+            <p>إضافة عنصر إلى قائمة باستخدام <code>append</code>.</p>
+            <div class="code-container">
+                <pre id="code16"><code>my_list = [1, 2, 3]
+my_list.append(4)
+print(my_list)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 17 -->
+        <div class="item">
+            <h3>17. استخراج المفاتيح من القاموس</h3>
+            <p>استخراج المفاتيح من القاموس باستخدام <code>keys</code>.</p>
+            <div class="code-container">
+                <pre id="code17"><code>my_dict = {"name": "Alice", "age": 25}
+print(my_dict.keys())</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 18 -->
+        <div class="item">
+            <h3>18. استخراج القيم من القاموس</h3>
+            <p>استخراج القيم من القاموس باستخدام <code>values</code>.</p>
+            <div class="code-container">
+                <pre id="code18"><code>my_dict = {"name": "Alice", "age": 25}
+print(my_dict.values())</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 19 -->
+        <div class="item">
+            <h3>19. تحديث القاموس</h3>
+            <p>تحديث القاموس باستخدام <code>update</code>.</p>
+            <div class="code-container">
+                <pre id="code19"><code>my_dict = {"name": "Alice", "age": 25}
+my_dict.update({"age": 26})
+print(my_dict)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 20 -->
+        <div class="item">
+            <h3>20. إزالة عنصر من القائمة</h3>
+            <p>إزالة عنصر من القائمة باستخدام <code>remove</code>.</p>
+            <div class="code-container">
+                <pre id="code20"><code>my_list = [1, 2, 3, 4]
+my_list.remove(3)
+print(my_list)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 21 -->
+        <div class="item">
+            <h3>21. إزالة العنصر الأخير من القائمة</h3>
+            <p>استخدام <code>pop</code> لإزالة العنصر الأخير من القائمة.</p>
+            <div class="code-container">
+                <pre id="code21"><code>my_list = [1, 2, 3, 4]
+my_list.pop()
+print(my_list)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 22 -->
+        <div class="item">
+            <h3>22. الوصول إلى عناصر Tuple</h3>
+            <p>الوصول إلى عناصر tuple باستخدام الفهرس.</p>
+            <div class="code-container">
+                <pre id="code22"><code>my_tuple = (1, 2, 3, 4)
+print(my_tuple[2])</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 23 -->
+        <div class="item">
+            <h3>23. إضافة عنصر إلى المجموعة</h3>
+            <p>إضافة عنصر إلى المجموعة باستخدام <code>add</code>.</p>
+            <div class="code-container">
+                <pre id="code23"><code>my_set = {1, 2, 3}
+my_set.add(4)
+print(my_set)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 24 -->
+        <div class="item">
+            <h3>24. إزالة عنصر من المجموعة</h3>
+            <p>إزالة عنصر من المجموعة باستخدام <code>remove</code>.</p>
+            <div class="code-container">
+                <pre id="code24"><code>my_set = {1, 2, 3}
+my_set.remove(2)
+print(my_set)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 25 -->
+        <div class="item">
+            <h3>25. الحصول على طول السلسلة النصية</h3>
+            <p>الحصول على طول السلسلة النصية باستخدام <code>len</code>.</p>
+            <div class="code-container">
+                <pre id="code25"><code>my_string = "Hello, World!"
+print(len(my_string))</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 26 -->
+        <div class="item">
+            <h3>26. تقسيم السلسلة النصية</h3>
+            <p>تقسيم السلسلة النصية باستخدام <code>split</code>.</p>
+            <div class="code-container">
+                <pre id="code26"><code>my_string = "Hello, World!"
+words = my_string.split(", ")
+print(words)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 27 -->
+        <div class="item">
+            <h3>27. استبدال جزء من السلسلة النصية</h3>
+            <p>استبدال جزء من السلسلة النصية باستخدام <code>replace</code>.</p>
+            <div class="code-container">
+                <pre id="code27"><code>my_string = "Hello, World!"
+new_string = my_string.replace("World", "Python")
+print(new_string)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 28 -->
+        <div class="item">
+            <h3>28. تحويل النص إلى أحرف صغيرة</h3>
+            <p>تحويل النص إلى أحرف صغيرة باستخدام <code>lower</code>.</p>
+            <div class="code-container">
+                <pre id="code28"><code>my_string = "Hello, World!"
+print(my_string.lower())</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 29 -->
+        <div class="item">
+            <h3>29. تحويل النص إلى أحرف كبيرة</h3>
+            <p>تحويل النص إلى أحرف كبيرة باستخدام <code>upper</code>.</p>
+            <div class="code-container">
+                <pre id="code29"><code>my_string = "Hello, World!"
+print(my_string.upper())</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 30 -->
+        <div class="item">
+            <h3>30. إزالة المسافات الزائدة</h3>
+            <p>إزالة المسافات الزائدة من السلسلة النصية باستخدام <code>strip</code>.</p>
+            <div class="code-container">
+                <pre id="code30"><code>my_string = "   Hello, World!   "
+print(my_string.strip())</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 31 -->
+        <div class="item">
+            <h3>31. التحقق من وجود نص معين</h3>
+            <p>التحقق من وجود نص معين في السلسلة باستخدام <code>in</code>.</p>
+            <div class="code-container">
+                <pre id="code31"><code>my_string = "Hello, World!"
+print("World" in my_string)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 32 -->
+        <div class="item">
+            <h3>32. دمج قائمة من السلاسل النصية</h3>
+            <p>دمج قائمة من السلاسل النصية باستخدام <code>join</code>.</p>
+            <div class="code-container">
+                <pre id="code32"><code>my_list = ["Hello", "World"]
+print(" ".join(my_list))</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 33 -->
+        <div class="item">
+            <h3>33. القسمة الصحيحة</h3>
+            <p>قسمة الأعداد بشكل صحيح باستخدام <code>//</code>.</p>
+            <div class="code-container">
+                <pre id="code33"><code>print(5 // 2)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 34 -->
+        <div class="item">
+            <h3>34. القسمة العشرية</h3>
+            <p>قسمة الأعداد مع الحفاظ على الفاصلة العشرية باستخدام <code>/</code>.</p>
+            <div class="code-container">
+                <pre id="code34"><code>print(5 / 2)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 35 -->
+        <div class="item">
+            <h3>35. الأس الطاقي</h3>
+            <p>رفع عدد إلى أس باستخدام <code>**</code>.</p>
+            <div class="code-container">
+                <pre id="code35"><code>print(2 ** 3)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 36 -->
+        <div class="item">
+            <h3>36. عملية الباقي</h3>
+            <p>الحصول على باقي القسمة باستخدام <code>%</code>.</p>
+            <div class="code-container">
+                <pre id="code36"><code>print(5 % 2)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 37 -->
+        <div class="item">
+            <h3>37. دالة الإدخال</h3>
+            <p>الحصول على إدخال من المستخدم باستخدام <code>input</code>.</p>
+            <div class="code-container">
+                <pre id="code37"><code>name = input("Enter your name: ")
+print(f"Hello, {name}!")</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 38 -->
+        <div class="item">
+            <h3>38. دالة التنسيق</h3>
+            <p>استخدام <code>format</code> لتنسيق النصوص.</p>
+            <div class="code-container">
+                <pre id="code38"><code>name = "Alice"
+age = 25
+print("Name: {}, Age: {}".format(name, age))</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 39 -->
+        <div class="item">
+            <h3>39. عكس ترتيب القائمة</h3>
+            <p>عكس ترتيب العناصر في القائمة باستخدام <code>reverse</code>.</p>
+            <div class="code-container">
+                <pre id="code39"><code>my_list = [1, 2, 3, 4]
+my_list.reverse()
+print(my_list)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 40 -->
+        <div class="item">
+            <h3>40. ترتيب القائمة</h3>
+            <p>ترتيب عناصر القائمة باستخدام <code>sort</code>.</p>
+            <div class="code-container">
+                <pre id="code40"><code>my_list = [4, 2, 3, 1]
+my_list.sort()
+print(my_list)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 41 -->
+        <div class="item">
+            <h3>41. عدد تكرار العناصر في Tuple</h3>
+            <p>عدد تكرار العناصر في التابلو باستخدام <code>count</code>.</p>
+            <div class="code-container">
+                <pre id="code41"><code>my_tuple = (1, 2, 2, 3, 2)
+print(my_tuple.count(2))</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 42 -->
+        <div class="item">
+            <h3>42. البحث عن فهرس عنصر في Tuple</h3>
+            <p>البحث عن فهرس عنصر في التابلو باستخدام <code>index</code>.</p>
+            <div class="code-container">
+                <pre id="code42"><code>my_tuple = (1, 2, 3, 4)
+print(my_tuple.index(3))</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 43 -->
+        <div class="item">
+            <h3>43. استخراج جزء من القائمة</h3>
+            <p>استخراج جزء من قائمة باستخدام <code>slicing</code>.</p>
+            <div class="code-container">
+                <pre id="code43"><code>my_list = [1, 2, 3, 4, 5]
+print(my_list[1:4])</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 44 -->
+        <div class="item">
+            <h3>44. دالة Lambda</h3>
+            <p>إنشاء دالة بسيطة باستخدام <code>lambda</code>.</p>
+            <div class="code-container">
+                <pre id="code44"><code>multiply = lambda x, y: x * y
+print(multiply(2, 3))</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 45 -->
+        <div class="item">
+            <h3>45. دالة Map</h3>
+            <p>استخدام <code>map</code> لتطبيق دالة على قائمة من العناصر.</p>
+            <div class="code-container">
+                <pre id="code45"><code>my_list = [1, 2, 3, 4]
+result = list(map(lambda x: x * 2, my_list))
+print(result)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 46 -->
+        <div class="item">
+            <h3>46. دالة Filter</h3>
+            <p>استخدام <code>filter</code> لاستخراج عناصر من قائمة بناءً على شرط.</p>
+            <div class="code-container">
+                <pre id="code46"><code>my_list = [1, 2, 3, 4, 5]
+result = list(filter(lambda x: x > 3, my_list))
+print(result)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 47 -->
+        <div class="item">
+            <h3>47. دالة Reduce</h3>
+            <p>استخدام <code>reduce</code> لتطبيق دالة بشكل تكراري على العناصر.</p>
+            <div class="code-container">
+                <pre id="code47"><code>from functools import reduce
+my_list = [1, 2, 3, 4]
+result = reduce(lambda x, y: x + y, my_list)
+print(result)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 48 -->
+        <div class="item">
+            <h3>48. دالة Zip</h3>
+            <p>استخدام <code>zip</code> لدمج قوائم متعددة في قائمة من tuples.</p>
+            <div class="code-container">
+                <pre id="code48"><code>list1 = [1, 2, 3]
+list2 = ['a', 'b', 'c']
+result = list(zip(list1, list2))
+print(result)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 49 -->
+        <div class="item">
+            <h3>49. دالة Enumerate</h3>
+            <p>استخدام <code>enumerate</code> للحصول على الفهرس والعنصر في القائمة.</p>
+            <div class="code-container">
+                <pre id="code49"><code>my_list = ['a', 'b', 'c']
+for index, value in enumerate(my_list):
+    print(index, value)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 50 -->
+        <div class="item">
+            <h3>50. دالة Try و Except</h3>
+            <p>استخدام <code>try</code> و <code>except</code> للتعامل مع الأخطاء.</p>
+            <div class="code-container">
+                <pre id="code50"><code>try:
+    result = 10 / 0
+except ZeroDivisionError:
+    print("Cannot divide by zero")</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 51 -->
+        <div class="item">
+            <h3>51. قوائم الاستيعاب</h3>
+            <p>إنشاء قائمة جديدة باستخدام <code>list comprehension</code>.</p>
+            <div class="code-container">
+                <pre id="code51"><code>my_list = [1, 2, 3, 4]
+result = [x * 2 for x in my_list]
+print(result)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 52 -->
+        <div class="item">
+            <h3>52. قواميس الاستيعاب</h3>
+            <p>إنشاء قاموس باستخدام <code>dict comprehension</code>.</p>
+            <div class="code-container">
+                <pre id="code52"><code>my_list = [1, 2, 3, 4]
+result = {x: x * 2 for x in my_list}
+print(result)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 53 -->
+        <div class="item">
+            <h3>53. مجموعات الاستيعاب</h3>
+            <p>إنشاء مجموعة باستخدام <code>set comprehension</code>.</p>
+            <div class="code-container">
+                <pre id="code53"><code>my_list = [1, 2, 3, 4]
+result = {x * 2 for x in my_list}
+print(result)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 54 -->
+        <div class="item">
+            <h3>54. المتغيرات العالمية</h3>
+            <p>استخدام المتغيرات العالمية باستخدام <code>global</code>.</p>
+            <div class="code-container">
+                <pre id="code54"><code>x = 10
+def my_func():
+    global x
+    x = 20
+my_func()
+print(x)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 55 -->
+        <div class="item">
+            <h3>55. المتغيرات المحلية</h3>
+            <p>استخدام المتغيرات المحلية داخل الدوال.</p>
+            <div class="code-container">
+                <pre id="code55"><code>def my_func():
+    x = 10
+    print(x)
+my_func()</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 56 -->
+        <div class="item">
+            <h3>56. الدوال مع معاملات افتراضية</h3>
+            <p>الدوال مع معاملات افتراضية.</p>
+            <div class="code-container">
+                <pre id="code56"><code>def greet(name="Guest"):
+    print(f"Hello, {name}!")
+greet()
+greet("Alice")</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 57 -->
+        <div class="item">
+            <h3>57. الدوال مع عدد غير محدود من المعاملات</h3>
+            <p>الدوال مع عدد غير محدود من المعاملات باستخدام <code>*args</code>.</p>
+            <div class="code-container">
+                <pre id="code57"><code>def greet(*args):
+    for arg in args:
+        print(f"Hello, {arg}!")
+greet("Alice", "Bob", "Charlie")</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 58 -->
+        <div class="item">
+            <h3>58. الدوال مع معلمات</h3>
+            <p>الدوال مع معلمات باستخدام <code>**kwargs</code>.</p>
+            <div class="code-container">
+                <pre id="code58"><code>def greet(**kwargs):
+    for key, value in kwargs.items():
+        print(f"{key}: {value}")
+greet(name="Alice", age=25)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 59 -->
+        <div class="item">
+            <h3>59. الدوال العودية</h3>
+            <p>استخدام الدوال العودية (recursive).</p>
+            <div class="code-container">
+                <pre id="code59"><code>def factorial(n):
+    if n == 1:
+        return 1
+    else:
+        return n * factorial(n - 1)
+print(factorial(5))</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 60 -->
+        <div class="item">
+            <h3>60. تعريف فئة</h3>
+            <p>تعريف فئة (class) في بايثون.</p>
+            <div class="code-container">
+                <pre id="code60"><code>class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+    def greet(self):
+        print(f"Hello, my name is {self.name} and I am {self.age} years old.")
+person = Person("Alice", 25)
+person.greet()</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 61 -->
+        <div class="item">
+            <h3>61. الوراثة</h3>
+            <p>وراثة الخصائص من الفئة الأم.</p>
+            <div class="code-container">
+                <pre id="code61"><code>class Animal:
+    def speak(self):
+        print("Animal speaks")
+
+class Dog(Animal):
+    def speak(self):
+        print("Dog barks")
+
+dog = Dog()
+dog.speak()</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 62 -->
+        <div class="item">
+            <h3>62. الوراثة المتعددة</h3>
+            <p>الوراثة متعددة الفئات.</p>
+            <div class="code-container">
+                <pre id="code62"><code>class Animal:
+    def speak(self):
+        print("Animal speaks")
+
+class Dog:
+    def bark(self):
+        print("Dog barks")
+
+class DogAnimal(Animal, Dog):
+    pass
+
+dog_animal = DogAnimal()
+dog_animal.speak()
+dog_animal.bark()</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 63 -->
+        <div class="item">
+            <h3>63. تجاوز الطرق</h3>
+            <p>تجاوز الطرق في الفئات الموروثة.</p>
+            <div class="code-container">
+                <pre id="code63"><code>class Animal:
+    def speak(self):
+        print("Animal speaks")
+
+class Dog(Animal):
+    def speak(self):
+        print("Dog barks")
+
+dog = Dog()
+dog.speak()</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 64 -->
+        <div class="item">
+            <h3>64. الطرق الثابتة</h3>
+            <p>استخدام الطرق الثابتة (static methods) في الفئات.</p>
+            <div class="code-container">
+                <pre id="code64"><code>class MathOperations:
+    @staticmethod
+    def add(x, y):
+        return x + y
+
+print(MathOperations.add(5, 3))</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 65 -->
+        <div class="item">
+            <h3>65. الطرق الخاصة بالفئة</h3>
+            <p>استخدام الطرق الخاصة بالفئة (class methods).</p>
+            <div class="code-container">
+                <pre id="code65"><code>class Dog:
+    species = "Canis"
+
+    @classmethod
+    def set_species(cls, species):
+        cls.species = species
+
+Dog.set_species("Canis Lupus")
+print(Dog.species)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 66 -->
+        <div class="item">
+            <h3>66. الأساليب السحرية</h3>
+            <p>استخدام الأساليب السحرية مثل <code>__init__</code>, <code>__str__</code>.</p>
+            <div class="code-container">
+                <pre id="code66"><code>class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def __str__(self):
+        return f"{self.name} is {self.age} years old."
+
+person = Person("Alice", 25)
+print(person)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 67 -->
+        <div class="item">
+            <h3>67. الطريقة __repr__</h3>
+            <p>استخدام <code>__repr__</code> لإرجاع تمثيل نصي للفئة.</p>
+            <div class="code-container">
+                <pre id="code67"><code>class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def __repr__(self):
+        return f"Person({self.name}, {self.age})"
+
+person = Person("Alice", 25)
+print(repr(person))</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 68 -->
+        <div class="item">
+            <h3>68. الطريقة __del__</h3>
+            <p>استخدام <code>__del__</code> للتنظيف قبل تدمير الكائن.</p>
+            <div class="code-container">
+                <pre id="code68"><code>class Person:
+    def __init__(self, name):
+        self.name = name
+
+    def __del__(self):
+        print(f"{self.name} is being deleted.")
+
+person = Person("Alice")
+del person</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 69 -->
+        <div class="item">
+            <h3>69. الخصائص</h3>
+            <p>استخدام <code>property</code> للحصول على أو تعيين القيم بطريقة آمنة.</p>
+            <div class="code-container">
+                <pre id="code69"><code>class Person:
+    def __init__(self, name):
+        self._name = name
+
+    @property
+    def name(self):
+        return self._name
+
+    @name.setter
+    def name(self, value):
+        self._name = value
+
+person = Person("Alice")
+print(person.name)
+person.name = "Bob"
+print(person.name)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 70 -->
+        <div class="item">
+            <h3>70. ديكورات الخصائص</h3>
+            <p>استخدام <code>@property</code> و <code>@name.setter</code> كديكورات.</p>
+            <div class="code-container">
+                <pre id="code70"><code>class Person:
+    def __init__(self, name):
+        self._name = name
+
+    @property
+    def name(self):
+        return self._name
+
+    @name.setter
+    def name(self, value):
+        self._name = value
+
+person = Person("Alice")
+print(person.name)
+person.name = "Bob"
+print(person.name)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 71 -->
+        <div class="item">
+            <h3>71. عمليات الملفات</h3>
+            <p>قراءة وكتابة الملفات باستخدام <code>open()</code>.</p>
+            <div class="code-container">
+                <pre id="code71"><code># Write to file
+with open("file.txt", "w") as file:
+    file.write("Hello, World!")
+
+# Read from file
+with open("file.txt", "r") as file:
+    content = file.read()
+print(content)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 72 -->
+        <div class="item">
+            <h3>72. إضافة محتوى إلى ملف</h3>
+            <p>إضافة محتوى إلى ملف موجود باستخدام <code>append()</code>.</p>
+            <div class="code-container">
+                <pre id="code72"><code>with open("file.txt", "a") as file:
+    file.write("\nAppending new line.")</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 73 -->
+        <div class="item">
+            <h3>73. عمليات المجلدات</h3>
+            <p>إنشاء المجلدات وقراءة الملفات باستخدام <code>os</code>.</p>
+            <div class="code-container">
+                <pre id="code73"><code>import os
+os.mkdir("new_directory")
+os.rename("new_directory", "renamed_directory")
+print(os.listdir())</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 74 -->
+        <div class="item">
+            <h3>74. حذف ملف</h3>
+            <p>حذف ملف باستخدام <code>os.remove()</code>.</p>
+            <div class="code-container">
+                <pre id="code74"><code>import os
+os.remove("file.txt")</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 75 -->
+        <div class="item">
+            <h3>75. متغيرات البيئة</h3>
+            <p>قراءة متغيرات البيئة باستخدام <code>os.environ</code>.</p>
+            <div class="code-container">
+                <pre id="code75"><code>import os
+print(os.environ["HOME"])</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 76 -->
+        <div class="item">
+            <h3>76. التعابير النمطية</h3>
+            <p>استخدام <code>re</code> للبحث عن الأنماط في النصوص.</p>
+            <div class="code-container">
+                <pre id="code76"><code>import re
+text = "Hello, my number is 12345."
+result = re.findall(r'\d+', text)
+print(result)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 77 -->
+        <div class="item">
+            <h3>77. كائن Match</h3>
+            <p>استخدام كائن <code>Match</code> من <code>re</code> للحصول على معلومات دقيقة عن النمط.</p>
+            <div class="code-container">
+                <pre id="code77"><code>import re
+text = "My phone number is 12345."
+match = re.search(r'\d+', text)
+if match:
+    print(match.group())</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 78 -->
+        <div class="item">
+            <h3>78. الاستبدال باستخدام التعابير النمطية</h3>
+            <p>استخدام <code>re.sub()</code> لاستبدال الأنماط في النصوص.</p>
+            <div class="code-container">
+                <pre id="code78"><code>import re
+text = "I have 2 apples."
+new_text = re.sub(r'\d+', 'three', text)
+print(new_text)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 79 -->
+        <div class="item">
+            <h3>79. تنسيق السلاسل النصية</h3>
+            <p>تنسيق السلاسل النصية باستخدام <code>f-strings</code>.</p>
+            <div class="code-container">
+                <pre id="code79"><code>name = "Alice"
+age = 25
+message = f"Hello, {name}. You are {age} years old."
+print(message)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 80 -->
+        <div class="item">
+            <h3>80. تنسيق السلاسل النصية</h3>
+            <p>تنسيق السلاسل النصية باستخدام <code>%</code>.</p>
+            <div class="code-container">
+                <pre id="code80"><code>name = "Alice"
+age = 25
+message = "Hello, %s. You are %d years old." % (name, age)
+print(message)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 81 -->
+        <div class="item">
+            <h3>81. قوائم الاستيعاب</h3>
+            <p>استخدام القوائم المفهومة لتوليد القوائم بسرعة.</p>
+            <div class="code-container">
+                <pre id="code81"><code>numbers = [1, 2, 3, 4]
+squared = [x**2 for x in numbers]
+print(squared)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 82 -->
+        <div class="item">
+            <h3>82. قواميس الاستيعاب</h3>
+            <p>استخدام القواميس المفهومة لتوليد القواميس بسرعة.</p>
+            <div class="code-container">
+                <pre id="code82"><code>numbers = [1, 2, 3, 4]
+squared = {x: x**2 for x in numbers}
+print(squared)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 83 -->
+        <div class="item">
+            <h3>83. مجموعات الاستيعاب</h3>
+            <p>استخدام المفهوم الخاص بالمجموعات لتوليد المجموعات بسرعة.</p>
+            <div class="code-container">
+                <pre id="code83"><code>numbers = [1, 2, 3, 4]
+squared = {x**2 for x in numbers}
+print(squared)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 84 -->
+        <div class="item">
+            <h3>84. دوال Lambda</h3>
+            <p>تعريف وظائف lambda لاختصار الكود.</p>
+            <div class="code-container">
+                <pre id="code84"><code>add = lambda x, y: x + y
+print(add(5, 3))</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 85 -->
+        <div class="item">
+            <h3>85. دالة Map</h3>
+            <p>استخدام <code>map()</code> لتطبيق وظيفة على كل عنصر في قائمة.</p>
+            <div class="code-container">
+                <pre id="code85"><code>numbers = [1, 2, 3, 4]
+squared = map(lambda x: x**2, numbers)
+print(list(squared))</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 86 -->
+        <div class="item">
+            <h3>86. دالة Filter</h3>
+            <p>استخدام <code>filter()</code> لتصفية العناصر بناءً على دالة.</p>
+            <div class="code-container">
+                <pre id="code86"><code>numbers = [1, 2, 3, 4, 5]
+even = filter(lambda x: x % 2 == 0, numbers)
+print(list(even))</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 87 -->
+        <div class="item">
+            <h3>87. دالة Reduce</h3>
+            <p>استخدام <code>reduce()</code> للتقليص على قائمة إلى قيمة واحدة.</p>
+            <div class="code-container">
+                <pre id="code87"><code>from functools import reduce
+numbers = [1, 2, 3, 4]
+product = reduce(lambda x, y: x * y, numbers)
+print(product)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 88 -->
+        <div class="item">
+            <h3>88. دالة Zip</h3>
+            <p>استخدام <code>zip()</code> لدمج القوائم معًا.</p>
+            <div class="code-container">
+                <pre id="code88"><code>names = ['Alice', 'Bob', 'Charlie']
+ages = [25, 30, 35]
+zipped = zip(names, ages)
+print(list(zipped))</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 89 -->
+        <div class="item">
+            <h3>89. دالة Any</h3>
+            <p>استخدام <code>any()</code> لاختبار ما إذا كانت هناك قيمة صحيحة في القائمة.</p>
+            <div class="code-container">
+                <pre id="code89"><code>numbers = [0, 1, 2, 3]
+result = any(numbers)
+print(result)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 90 -->
+        <div class="item">
+            <h3>90. دالة All</h3>
+            <p>استخدام <code>all()</code> لاختبار ما إذا كانت جميع العناصر صحيحة في القائمة.</p>
+            <div class="code-container">
+                <pre id="code90"><code>numbers = [1, 2, 3]
+result = all(numbers)
+print(result)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 91 -->
+        <div class="item">
+            <h3>91. عكس ترتيب القائمة</h3>
+            <p>عكس ترتيب العناصر في القائمة باستخدام <code>reverse()</code>.</p>
+            <div class="code-container">
+                <pre id="code91"><code>numbers = [1, 2, 3, 4]
+numbers.reverse()
+print(numbers)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 92 -->
+        <div class="item">
+            <h3>92. ترتيب القائمة</h3>
+            <p>ترتيب عناصر القائمة باستخدام <code>sort()</code>.</p>
+            <div class="code-container">
+                <pre id="code92"><code>numbers = [4, 3, 2, 1]
+numbers.sort()
+print(numbers)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 93 -->
+        <div class="item">
+            <h3>93. ترتيب القائمة بترتيب عكسي</h3>
+            <p>ترتيب العناصر في القائمة بترتيب عكسي باستخدام <code>sort(reverse=True)</code>.</p>
+            <div class="code-container">
+                <pre id="code93"><code>numbers = [1, 2, 3, 4]
+numbers.sort(reverse=True)
+print(numbers)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 94 -->
+        <div class="item">
+            <h3>94. استخراج جزء من القائمة</h3>
+            <p>استخدام الشرائح لاستخراج جزء من القائمة.</p>
+            <div class="code-container">
+                <pre id="code94"><code>numbers = [1, 2, 3, 4, 5]
+subset = numbers[1:4]
+print(subset)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 95 -->
+        <div class="item">
+            <h3>95. دمج القائمة</h3>
+            <p>استخدام <code>join()</code> للانضمام إلى العناصر في قائمة نصية.</p>
+            <div class="code-container">
+                <pre id="code95"><code>words = ["Hello", "World"]
+sentence = " ".join(words)
+print(sentence)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 96 -->
+        <div class="item">
+            <h3>96. إضافة عنصر إلى القائمة</h3>
+            <p>إضافة عنصر إلى القائمة باستخدام <code>append()</code>.</p>
+            <div class="code-container">
+                <pre id="code96"><code>numbers = [1, 2, 3]
+numbers.append(4)
+print(numbers)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 97 -->
+        <div class="item">
+            <h3>97. إزالة العنصر الأخير من القائمة</h3>
+            <p>استخدام <code>pop()</code> لإزالة العنصر الأخير من القائمة.</p>
+            <div class="code-container">
+                <pre id="code97"><code>numbers = [1, 2, 3]
+last = numbers.pop()
+print(last)
+print(numbers)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 98 -->
+        <div class="item">
+            <h3>98. إزالة عنصر معين من القائمة</h3>
+            <p>إزالة عنصر معين من القائمة باستخدام <code>remove()</code>.</p>
+            <div class="code-container">
+                <pre id="code98"><code>numbers = [1, 2, 3]
+numbers.remove(2)
+print(numbers)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+
+        <!-- المثال 99 -->
+        <div class="item">
+            <h3>99. إزالة جميع العناصر من القائمة</h3>
+            <p>إزالة جميع العناصر من القائمة باستخدام <code>clear()</code>.</p>
+            <div class="code-container">
+                <pre id="code99"><code>numbers = [1, 2, 3]
+numbers.clear()
+print(numbers)</code></pre>
+                <button class="copy-btn">نسخ</button>
+            </div>
+        </div>
+</div>
+
+<div class="notification" id="notification">تم النسخ بنجاح! 📋</div>
+
+<script>
+    document.querySelectorAll('.copy-btn').forEach(button => {
+        button.addEventListener('click', (e) => {
+            const code = e.currentTarget.parentElement.querySelector('code').innerText;
+            navigator.clipboard.writeText(code).then(() => {
+                showNotification();
+            });
+        });
+    });
+
+    function showNotification() {
+        const notification = document.getElementById('notification');
+        notification.style.display = 'block';
+        setTimeout(() => {
+            notification.style.display = 'none';
+        }, 2000);
+    }
+</script>
+
+</body>
+</html>
